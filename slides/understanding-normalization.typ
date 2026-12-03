@@ -457,7 +457,7 @@
 
       [
         #figure(
-          image("images/normalization/saul.webp", width: 100%),
+          image("images/normalization/saul.jpg", width: 100%),
           supplement: none,
         )
       ],
